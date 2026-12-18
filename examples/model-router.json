@@ -1,0 +1,9 @@
+{
+  "stickTurns": 3,
+  "routes": {
+    "cheap":  [{ "provider": "my-gateway", "id": "small-model", "level": "off", "probeUrl": "https://gateway.example.com/v1/models" }],
+    "medium": [{ "provider": "anthropic", "id": "claude-sonnet-5.5", "level": "medium" }],
+    "hard":   [{ "provider": "anthropic", "id": "claude-opus-5.5", "level": "high" }],
+    "plan":   [{ "provider": "anthropic", "id": "claude-opus-5.5", "level": "xhigh" }]
+  }
+}
